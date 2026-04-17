@@ -1,0 +1,41 @@
+```
+# WordPress plugin specific ignores
+*.log
+*.tmp
+*.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Cache and temporary files
+wp-content/cache/
+*.cache
+*.tmp
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Thumbnails and system files
+Thumbs.db
+.DS_Store
+
+# PHP related
+*.php~
+phpunit.xml.dist
+
+# Node.js if present
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build artifacts if present
+dist/
+build/
+*.min.js
+*.min.css
+```
